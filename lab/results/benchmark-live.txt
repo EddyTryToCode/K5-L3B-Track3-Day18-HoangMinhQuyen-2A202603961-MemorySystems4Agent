@@ -1,0 +1,10 @@
+# Live benchmark — provider=ollama, model=qwen2.5
+Token trong bảng dùng cùng estimator với offline; provider input tokens là số provider báo về.
+
+## Long-Context Stress — 1 conversations / 16 turns / 3 recall questions
+| Agent    | Agent tokens only   | Prompt tokens processed   | Cross-session recall   | Response quality   | Memory growth (bytes)   | Compactions   |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline | 3612                | 29545                     | 0.00                   | 2.00               | 0                       | 0             |
+| Advanced | 4322                | 12384                     | 1.00                   | 4.33               | 254                     | 26            |
+- Baseline: provider input tokens = 32948, live errors = 0
+- Advanced: provider input tokens = 14364, live errors = 0
