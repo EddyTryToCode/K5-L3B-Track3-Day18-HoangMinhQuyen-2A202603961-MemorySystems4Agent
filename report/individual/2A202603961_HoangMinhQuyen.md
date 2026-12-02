@@ -4,7 +4,7 @@
 
 - Họ và tên: Hoàng Minh Quyền
 - MSSV: 2A202603961
-- Link repo và commit code đã chạy: https://github.com/EddyTryToCode/K5-L3B-Track3-Day18-HoangMinhQuyen-2A202603961-MemorySystems4Agent — log trong `lab/results/` được tạo từ working tree trên nền commit `fab9df1` trước khi commit bài làm; commit nộp bài: [điền hash sau khi commit và chạy lại log]
+- Link repo và commit code đã chạy: https://github.com/EddyTryToCode/K5-L3B-Track3-Day18-HoangMinhQuyen-2A202603961-MemorySystems4Agent — code ở commit `b9cbd4d`; mọi log trong `lab/results/` được chạy lại trên commit này với working tree sạch.
 - Môi trường: WSL2 Ubuntu (Linux 6.18), conda env `day18` với Python 3.11.18, pytest 8.4.2, tabulate 0.9.0, python-dotenv 1.0.1. Live bonus: conda env riêng `day18-live` (Python 3.11.18, langchain 1.5.2, cài từ `lab/config/requirements-live.txt`), Ollama local với model `qwen2.5`.
 - Lệnh:
 
